@@ -1,6 +1,6 @@
 # Hair loss blood test prices without insurance, January 2027
 
-The lowest prices without insurance: a ferritin test $22.95 (Ulta Lab Tests), a thyroid (TSH) test $22.95 (Ulta Lab Tests) and a vitamin D test $29 (CalaDX). 73 tests at 9 US labs, ordered online and paid by you, each read on the lab's own page. Your doctor may order the same tests through insurance.
+The lowest prices without insurance, order fees included and before any code: a ferritin test $24 (CalaDX), a thyroid (TSH) test $29 (CalaDX) and a vitamin D test $29 (CalaDX). 73 tests at 9 US labs, ordered online and paid by you, each read on the lab's own page. Your doctor may order the same tests through insurance.
 
 **Today's prices, and which tests your state allows:** https://hairlosscompare.com/blood-tests?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01
 
@@ -15,58 +15,58 @@ The lowest prices without insurance: a ferritin test $22.95 (Ulta Lab Tests), a 
 
 ## Ferritin (stored iron)
 
-| Lab | Test | Price | Good to know | Read on its page |
+| Lab | Test | Price for one order | Good to know | Read on its page |
 | --- | --- | --- | --- | --- |
-| Ulta Lab Tests | Ferritin Blood Test | **$22.95** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 17 Dec 2026 |
 | CalaDX | Ferritin test | **$24 at Quest** | $29 at Labcorp, $31 at BioReference. Check your ZIP. BioReference serves NY and NJ. Unavailable in HI and RI. | 28 Dec 2026 |
-| Walk-In Lab | Ferritin Blood Test | **$29** | Walk-In Lab adds a $6.00 physician fee per order. Not sold in NY, NJ, RI, MA or MD. | 22 Dec 2026 |
+| Walk-In Lab | Ferritin Blood Test | **$35 ($29 + $6 order fee)** | Walk-In Lab adds a $6.00 physician fee per order. Not sold in NY, NJ, RI, MA or MD. | 22 Dec 2026 |
+| Ulta Lab Tests | Ferritin Blood Test | **$35.90 ($22.95 + $12.95 order fee)** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 17 Dec 2026 |
 | Everlywell | Ferritin Blood Test | **$50** | No lab visits in AZ, DE, MA, NJ, NY, OK, PA, or RI. Select Ferritin under Most ordered in the Everlywell shop. | 28 Dec 2026 |
 | Private MD Labs | Iron Storage Test (Ferritin) | **$53 one-time** | Available in 46 US states (not available in NY, NJ, RI, or HI). | 23 Dec 2026 |
 | Labcorp OnDemand | Ferritin Test | **$59** | Ages 18 to 100; wait at least 72 hours after biotin supplements before sample collection. | 22 Dec 2026 |
 
 ## Thyroid (TSH)
 
-| Lab | Test | Price | Good to know | Read on its page |
+| Lab | Test | Price for one order | Good to know | Read on its page |
 | --- | --- | --- | --- | --- |
-| Ulta Lab Tests | Thyroid-Stimulating Hormone (TSH) Blood Test | **$22.95** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 23 Dec 2026 |
 | CalaDX | TSH test | **$29 at Quest** | $32 at Labcorp, $35 at BioReference. Check your ZIP. BioReference serves NY and NJ. Unavailable in HI and RI. | 28 Dec 2026 |
-| Walk-In Lab | Thyroid-stimulating Hormone (TSH) Blood Test | **$35** | Walk-In Lab adds a $6.00 physician fee per order. Not sold in NY, NJ, RI, MA or MD. | 22 Dec 2026 |
+| Ulta Lab Tests | Thyroid-Stimulating Hormone (TSH) Blood Test | **$35.90 ($22.95 + $12.95 order fee)** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 23 Dec 2026 |
+| Walk-In Lab | Thyroid-stimulating Hormone (TSH) Blood Test | **$41 ($35 + $6 order fee)** | Walk-In Lab adds a $6.00 physician fee per order. Not sold in NY, NJ, RI, MA or MD. | 22 Dec 2026 |
 | Private MD Labs | Thyroid-Stimulating Hormone (TSH) Blood Test | **$54 one-time** | Available in 46 US states (not available in NY, NJ, RI, or HI). | 23 Dec 2026 |
 
 ## Vitamin D
 
-| Lab | Test | Price | Good to know | Read on its page |
+| Lab | Test | Price for one order | Good to know | Read on its page |
 | --- | --- | --- | --- | --- |
 | CalaDX | Vitamin D (25-hydroxy) test | **$29 at Quest** | $47 at Labcorp, $55 at BioReference. Check your ZIP. BioReference serves NY and NJ. Unavailable in HI and RI. | 28 Dec 2026 |
-| Ulta Lab Tests | Vitamin D, 25-Hydroxy (25-OH D) Total Blood Test | **$46.95** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 27 Dec 2026 |
-| Walk-In Lab | Vitamin D 25-Hydroxy Blood Test | **$59** | Walk-In Lab adds a $6.00 physician fee per order. Not sold in NY, NJ, RI, MA or MD. | 22 Dec 2026 |
+| Ulta Lab Tests | Vitamin D, 25-Hydroxy (25-OH D) Total Blood Test | **$59.90 ($46.95 + $12.95 order fee)** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 27 Dec 2026 |
+| Walk-In Lab | Vitamin D 25-Hydroxy Blood Test | **$65 ($59 + $6 order fee)** | Walk-In Lab adds a $6.00 physician fee per order. Not sold in NY, NJ, RI, MA or MD. | 22 Dec 2026 |
 | Everlywell | Vitamin D (25-OH, Total) Blood Test | **$66** | No lab visits in AZ, DE, MA, NJ, NY, OK, PA, or RI. | 17 Dec 2026 |
 | Labcorp OnDemand | Vitamin D Test (25-Hydroxyvitamin D) | **$99** | Ages 18 to 100; no special preparation needed. | 22 Dec 2026 |
 
 ## Zinc
 
-| Lab | Test | Price | Good to know | Read on its page |
+| Lab | Test | Price for one order | Good to know | Read on its page |
 | --- | --- | --- | --- | --- |
 | CalaDX | Zinc test | **$26 at Quest** | $26 at Labcorp, $22 at BioReference. Check your ZIP. BioReference serves NY and NJ. Unavailable in HI and RI. | 28 Dec 2026 |
-| Walk-In Lab | Zinc Blood Test | **$40** | Walk-In Lab adds a $6.00 physician fee per order. Not sold in NY, NJ, RI, MA or MD. | 22 Dec 2026 |
-| Ulta Lab Tests | Zinc Blood Test | **$46.95** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 27 Dec 2026 |
+| Walk-In Lab | Zinc Blood Test | **$46 ($40 + $6 order fee)** | Walk-In Lab adds a $6.00 physician fee per order. Not sold in NY, NJ, RI, MA or MD. | 22 Dec 2026 |
+| Ulta Lab Tests | Zinc Blood Test | **$59.90 ($46.95 + $12.95 order fee)** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 27 Dec 2026 |
 | Private MD Labs | Zinc Blood Test | **$77 one-time** | Available in 46 US states (not available in NY, NJ, RI, or HI). | 23 Dec 2026 |
 
 ## DHT
 
-| Lab | Test | Price | Good to know | Read on its page |
+| Lab | Test | Price for one order | Good to know | Read on its page |
 | --- | --- | --- | --- | --- |
 | CalaDX | Dihydrotestosterone (DHT) test | **$46 at Labcorp** | $50 at Quest, $78 at BioReference. Check your ZIP. BioReference serves NY and NJ. Unavailable in HI and RI. | 28 Dec 2026 |
-| Ulta Lab Tests | DHT Blood Test (LC/MS/MS) | **$54.95** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 23 Dec 2026 |
+| Ulta Lab Tests | DHT Blood Test (LC/MS/MS) | **$67.90 ($54.95 + $12.95 order fee)** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 23 Dec 2026 |
 | Labcorp OnDemand | DHT Test | **$119** |  | 23 Dec 2026 |
 | Private MD Labs | Dihydrotestosterone (DHT) LC/MS/MS Blood Test | **$173 one-time** | Available in 46 US states (not available in NY, NJ, RI, or HI). | 23 Dec 2026 |
 
 ## Panels and other tests
 
-| Lab | Test | Price | Good to know | Read on its page |
+| Lab | Test | Price for one order | Good to know | Read on its page |
 | --- | --- | --- | --- | --- |
 | Labcorp OnDemand | Complete Blood Count (CBC) Test | **$29** | Ages 18 to 100; confirm state availability at checkout. | 22 Dec 2026 |
-| Walk-In Lab | Iron and Total Iron-Binding Capacity (TIBC) Blood Test | **$32** | Walk-In Lab adds a $6.00 physician fee per order. Not sold in NY, NJ, RI, MA or MD. | 22 Dec 2026 |
+| Walk-In Lab | Iron and Total Iron-Binding Capacity (TIBC) Blood Test | **$38 ($32 + $6 order fee)** | Walk-In Lab adds a $6.00 physician fee per order. Not sold in NY, NJ, RI, MA or MD. | 22 Dec 2026 |
 | CalaDX | Iron Check Panel | **$49 at Quest** | $64 at Labcorp, $69 at BioReference. Check your ZIP. BioReference serves NY and NJ. Unavailable in HI and RI. | 28 Dec 2026 |
 | Private MD Labs | Iron, TIBC and Ferritin Blood Test Panel | **$49 one-time** | Available in 46 US states (not available in NY, NJ, RI, or HI). | 23 Dec 2026 |
 | CalaDX | Women's Essentials Panel | **$79 at Quest** | $135 at Labcorp, $159 at BioReference. Check your ZIP. BioReference serves NY and NJ. Unavailable in HI and RI. | 28 Dec 2026 |
@@ -74,29 +74,29 @@ The lowest prices without insurance: a ferritin test $22.95 (Ulta Lab Tests), a 
 | Labcorp OnDemand | Standard Thyroid Test (TSH and Free T4) | **$89** | Ages 18 to 100; wait at least 72 hours after biotin supplements before sample collection. | 22 Dec 2026 |
 | CalaDX | Total Thyroid Panel | **$89 at Quest** | $89 at Labcorp, $119 at BioReference. Check your ZIP. BioReference serves NY and NJ. Unavailable in HI and RI. | 28 Dec 2026 |
 | Labcorp OnDemand | Vitamin B12 and Folate Test | **$89** | Ages 18 to 100; confirm state availability at checkout. | 22 Dec 2026 |
-| Ulta Lab Tests | Hair Loss Thyroid & Ferritin Panel | **$98** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 17 Dec 2026 |
 | Vitals Vault | Essential Blood Panel (120+ Biomarkers incl. Ferritin & Thyroid) | **$99 one-time** | Available in 46 US states (unavailable in NY, NJ, HI, and RI). | 30 Dec 2026 |
 | Private MD Labs | Thyroid TSH with Free T4 & Free T3 Blood Test | **$100 one-time** | Available in 46 US states (not available in NY, NJ, RI, or HI). | 23 Dec 2026 |
 | Private MD Labs | Vitamin D Blood Test (25-Hydroxy D2 and D3) | **$100 one-time** | Available in 46 US states (not available in NY, NJ, RI, or HI). | 23 Dec 2026 |
 | Private MD Labs | Vitamin B12 and Folate Blood Test | **$105 one-time** | Available in 46 US states (not available in NY, NJ, RI, or HI). | 23 Dec 2026 |
 | Everlywell | Iron Check (Ferritin, Iron, TIBC & Saturation) | **$109** | No lab visits in AZ, DE, MA, NJ, NY, OK, PA, or RI. The button opens its shop: Iron Check is under Most ordered. | 28 Dec 2026 |
-| Walk-In Lab | Thyroid #2 Essential Blood Test Panel | **$110** | Walk-In Lab adds a $6.00 physician fee per order. Not sold in NY, NJ, RI, MA or MD. | 22 Dec 2026 |
-| Ulta Lab Tests | Hair Shedding Nutrient & Ferritin Panel | **$114** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 17 Dec 2026 |
+| Ulta Lab Tests | Hair Loss Thyroid & Ferritin Panel | **$110.95 ($98 + $12.95 order fee)** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 17 Dec 2026 |
+| Walk-In Lab | Thyroid #2 Essential Blood Test Panel | **$116 ($110 + $6 order fee)** | Walk-In Lab adds a $6.00 physician fee per order. Not sold in NY, NJ, RI, MA or MD. | 22 Dec 2026 |
 | Private MD Labs | Men's Hormone Light Test (6-Test Panel) | **$121 one-time** | Available in 46 US states (not available in NY, NJ, RI, or HI). | 23 Dec 2026 |
+| Ulta Lab Tests | Hair Shedding Nutrient & Ferritin Panel | **$126.95 ($114 + $12.95 order fee)** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 17 Dec 2026 |
 | Private MD Labs | Women's Hormone Light Test (Estradiol, FSH, LH, Testosterone) | **$128 one-time** | Available in 46 US states (not available in NY, NJ, RI, or HI). | 23 Dec 2026 |
 | myLAB Box | At Home Perimenopause Test | **$129** | Temporarily unavailable in NY state. | 15 Dec 2026 |
 | myLAB Box | At Home Thyroid Health Screening Test | **$139** | Temporarily unavailable in NY state. | 15 Dec 2026 |
 | CalaDX | Women's Hair and Skin Panel | **$143 at Quest** | $223 at Labcorp, $239 at BioReference. Check your ZIP. BioReference serves NY and NJ. Unavailable in HI and RI. | 28 Dec 2026 |
 | Everlywell | At-Home Thyroid Test (TSH, Free T3, Free T4 & TPO) | **$149** | Ships to every state except New York. The button opens its shop: Thyroid Test is under Most ordered. | 28 Dec 2026 |
-| Ulta Lab Tests | Hair Loss Panel | **$149** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 17 Dec 2026 |
-| Ulta Lab Tests | Men's DHT & Hair Loss Hormone Panel | **$160** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 17 Dec 2026 |
+| Ulta Lab Tests | Hair Loss Panel | **$161.95 ($149 + $12.95 order fee)** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 17 Dec 2026 |
+| Ulta Lab Tests | Men's DHT & Hair Loss Hormone Panel | **$172.95 ($160 + $12.95 order fee)** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 17 Dec 2026 |
 | CalaDX | Women's Hormones Panel | **$174 at Quest** | $319 at Labcorp, $319 at BioReference. Check your ZIP. BioReference serves NY and NJ. Unavailable in HI and RI. | 28 Dec 2026 |
 | Private MD Labs | Thyroid Panel with Ferritin, TPO Antibodies and Vitamin D | **$177 one-time** | Available in 46 US states (not available in NY, NJ, RI, or HI). | 23 Dec 2026 |
 | Labcorp OnDemand | Anemia Test (Ferritin, Iron, CBC, Vitamin B12 and Folate) | **$189** | Ages 18 to 100; wait at least 72 hours after biotin supplements before sample collection. | 22 Dec 2026 |
 | Home Test Box | PCOS Screening | **$189** |  | 13 Dec 2026 |
-| Walk-In Lab | Hair Loss (Alopecia) Blood Test Panel | **$195** | Walk-In Lab adds a $6.00 physician fee per order. Not sold in NY, NJ, RI, MA or MD. | 22 Dec 2026 |
 | Vitals Vault | Advanced Blood Panel (140+ Biomarkers incl. Ferritin, Thyroid & Hormones) | **$199 one-time** | Available in 46 US states (unavailable in NY, NJ, HI, and RI). | 30 Dec 2026 |
-| Ulta Lab Tests | Hair Loss Panel for Women | **$206** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 17 Dec 2026 |
+| Walk-In Lab | Hair Loss (Alopecia) Blood Test Panel | **$201 ($195 + $6 order fee)** | Walk-In Lab adds a $6.00 physician fee per order. Not sold in NY, NJ, RI, MA or MD. | 22 Dec 2026 |
+| Ulta Lab Tests | Hair Loss Panel for Women | **$218.95 ($206 + $12.95 order fee)** | Ulta adds a $12.95 collection fee per order. Unavailable in NY, NJ, RI or WY. | 17 Dec 2026 |
 | Home Test Box | Men's Health Test | **$229.95** |  | 13 Dec 2026 |
 | Everlywell | Women's Health Test (10 Hormones & Thyroid) | **$249** |  | 17 Dec 2026 |
 | myLAB Box | At Home Women's Health + Fertility Test | **$259** | Temporarily unavailable in NY state. | 15 Dec 2026 |
